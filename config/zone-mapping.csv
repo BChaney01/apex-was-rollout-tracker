@@ -1,0 +1,6 @@
+Zone_ID_Name,Temp_Control,Pick_Method,Aisle_Range,Active
+Z-01,Inbound_Receiving_Dock,Ambient,Pallet_Scan,D01-D12,TRUE
+Z-02,Fast_Mover_Pick_Module,Ambient,Each_Each_Pick,A01-A18,TRUE
+Z-03,Cold_Storage_Chiller,Chilled_38F,Case_Pick,C01-C08,TRUE
+Z-04,Bulk_Pallet_Reserve_B,Ambient,Pallet_Pick,B01-B24,FALSE
+Z-05,Outbound_Staging_Lanes,Ambient,Load_Consolidation,S01-S16,TRUE
