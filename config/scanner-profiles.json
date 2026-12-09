@@ -1,0 +1,7 @@
+{
+  "site_code": "DC-04",
+  "wms_environment": "UAT-STAGING",
+  "session_timeout_seconds": 900,
+  "print_server_host": "print-dc04.apexlogistics.internal",
+  "profiles": [
+    }
